@@ -12,7 +12,7 @@ body {
   padding: 20px;
   color: #000;
   font-family: "Courier Prime", "Courier New", monospace;
-background: #eef3fc url("images/background.png") center / cover no-repeat;}
+background: #eef3fc url("background.png") center / cover no-repeat;}
 
 .card {
   width: 100%;
